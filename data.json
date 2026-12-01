@@ -29740,5 +29740,15 @@
   "added": "2026-11-30",
   "votes": 593,
   "checked": "2026-11-30"
+ },
+ {
+  "id": "c3261f94652e",
+  "name": "Orkas",
+  "description": "Open-source desktop app for coordinating AI agents in a project workspace. Its Commander can organize research and supported coding agents so users can review their results together.",
+  "category": "Agents & Automation",
+  "url": "https://orkas.ai/open-source-ai-agent-orchestration/?source=gh_anikethaidirectory",
+  "source": "Community",
+  "added": "2026-12-02",
+  "checked": "2026-12-02"
  }
 ]
