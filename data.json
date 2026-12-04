@@ -6601,7 +6601,7 @@
   "url": "https://github.com/arnegiacomo/fugleramme",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 2391
  },
  {
@@ -6612,7 +6612,7 @@
   "url": "https://poltora.dev/redis",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 186
  },
  {
@@ -6623,7 +6623,7 @@
   "url": "https://narilabs.com/blog/nari-labs-leads-coval-voice-ai-benchmarks/",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "1fb92bf26136",
@@ -6633,7 +6633,7 @@
   "url": "https://www.benjoffe.com/map",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -6644,7 +6644,7 @@
   "url": "https://www.neobrutalism.dev/",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 166
  },
  {
@@ -6655,7 +6655,7 @@
   "url": "https://qxotic.ai/",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 6
  },
  {
@@ -6666,7 +6666,7 @@
   "url": "https://github.com/Ibtisam-Mohammad/Fly.exe",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 23
  },
  {
@@ -6677,7 +6677,7 @@
   "url": "https://flyortesla.com/insights",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -6688,7 +6688,7 @@
   "url": "https://screensize.net/reports/viewport-stats",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 42
  },
  {
@@ -6699,7 +6699,7 @@
   "url": "https://github.com/vstorm-co/agenticos",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -6710,7 +6710,7 @@
   "url": "https://ai.mcpharbor.dev/",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 10
  },
  {
@@ -6721,7 +6721,7 @@
   "url": "https://github.com/keydrisLabs/mcp-auth-keydris-template",
   "source": "Hacker News",
   "added": "2026-09-15",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 7
  },
  {
@@ -6732,7 +6732,7 @@
   "url": "https://withcapsule.app/",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 380
  },
  {
@@ -6743,8 +6743,9 @@
   "url": "https://github.com/powturbo/TurboBench/blob/master/benchmark.md",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
-  "votes": 5
+  "checked": "2026-12-04",
+  "votes": 5,
+  "fails": 1
  },
  {
   "id": "dafd142b1dcc",
@@ -6754,7 +6755,7 @@
   "url": "https://sunred.app/",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -6765,7 +6766,7 @@
   "url": "https://github.com/pizza-bot-app/pizza-bot",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 61
  },
  {
@@ -6776,7 +6777,7 @@
   "url": "https://bensunter.com/commentpulse.html",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 7
  },
  {
@@ -6787,7 +6788,7 @@
   "url": "https://github.com/greentfrapp/panel",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 54
  },
  {
@@ -6798,7 +6799,7 @@
   "url": "https://nerdulator.com",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -6809,7 +6810,7 @@
   "url": "https://github.com/ordewell/ordewell",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 56
  },
  {
@@ -6820,7 +6821,7 @@
   "url": "https://workatloss.com/",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 39
  },
  {
@@ -6831,7 +6832,7 @@
   "url": "https://github.com/sqliteai/warp",
   "source": "Hacker News",
   "added": "2026-09-16",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 16
  },
  {
@@ -6842,7 +6843,7 @@
   "url": "https://flat.social",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 166
  },
  {
@@ -6853,7 +6854,7 @@
   "url": "https://attalambda.com",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 49
  },
  {
@@ -6864,7 +6865,7 @@
   "url": "https://restarted.io/",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 26
  },
  {
@@ -6875,7 +6876,7 @@
   "url": "https://seasonmap.app",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 23
  },
  {
@@ -6886,7 +6887,7 @@
   "url": "https://manybot.org",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 10
  },
  {
@@ -6897,7 +6898,7 @@
   "url": "https://huggingface.co/ukisai/Swift-Qwen3.8-27b",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 33
  },
  {
@@ -6908,7 +6909,7 @@
   "url": "https://kosmi.io/kosmic-kart/",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -6919,7 +6920,7 @@
   "url": "https://github.com/alphasolutionsrepo/interakt",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 2
  },
  {
@@ -6930,7 +6931,7 @@
   "url": "https://runboli.com",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 29
  },
  {
@@ -6941,7 +6942,7 @@
   "url": "https://mateovalle.github.io/pixel-agents/",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -6952,7 +6953,7 @@
   "url": "https://github.com/chorylee/edge-ai-benchmarks",
   "source": "Hacker News",
   "added": "2026-09-17",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "564d3fef9b5a",
@@ -6962,7 +6963,7 @@
   "url": "https://www.producthunt.com/products/ever-beyond-space-conquest",
   "source": "Product Hunt",
   "added": "2026-09-17",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "9604177f0d19",
@@ -6972,7 +6973,7 @@
   "url": "https://www.producthunt.com/products/compute-arena-local-ai-benchmarks",
   "source": "Product Hunt",
   "added": "2026-09-17",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "b6f558c3e507",
@@ -6982,7 +6983,7 @@
   "url": "https://snapdrop.me",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 112
  },
  {
@@ -6993,7 +6994,7 @@
   "url": "https://mysetup.ai/",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 251
  },
  {
@@ -7004,7 +7005,7 @@
   "url": "https://attar.dev/",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 7
  },
  {
@@ -7015,7 +7016,7 @@
   "url": "https://skillbay.sh/",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 28
  },
  {
@@ -7026,7 +7027,7 @@
   "url": "https://github.com/lovablelabs/oj",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 18
  },
  {
@@ -7037,7 +7038,7 @@
   "url": "https://www.aclif.ai/",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 35
  },
  {
@@ -7048,7 +7049,7 @@
   "url": "https://juandecos.github.io/TurboZip/vortex.html",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 48
  },
  {
@@ -7059,7 +7060,7 @@
   "url": "https://github.com/Tombert/office365_flake",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 97
  },
  {
@@ -7070,7 +7071,7 @@
   "url": "https://github.com/visionably/outloud",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7081,7 +7082,7 @@
   "url": "https://github.com/vikcena01/ai-continuity-plugin",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7092,7 +7093,7 @@
   "url": "https://snapbracket.com/",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7103,7 +7104,7 @@
   "url": "https://github.com/marketplace/actions/vigil-pr-scanner",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 2
  },
  {
@@ -7114,7 +7115,7 @@
   "url": "https://github.com/jub0t/Concat",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -7125,7 +7126,7 @@
   "url": "https://jinx.fyi",
   "source": "Hacker News",
   "added": "2026-09-18",
-  "checked": "2026-11-23",
+  "checked": "2026-12-04",
   "votes": 9
  },
  {
@@ -7136,7 +7137,7 @@
   "url": "https://scry.io/",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 61
  },
  {
@@ -7147,7 +7148,7 @@
   "url": "https://www.ax-check.com/",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 38
  },
  {
@@ -7158,7 +7159,7 @@
   "url": "https://liveworld.info/",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 42
  },
  {
@@ -7169,7 +7170,7 @@
   "url": "https://github.com/Alurith/jeff",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 27
  },
  {
@@ -7180,7 +7181,7 @@
   "url": "https://gems.0x0000007a.com/",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 4
  },
  {
@@ -7191,7 +7192,7 @@
   "url": "https://github.com/binuka200/package-doctor",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 4
  },
  {
@@ -7202,7 +7203,7 @@
   "url": "https://gitlab.com/allddd/go-systemd-time",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 5
  },
  {
@@ -7213,7 +7214,7 @@
   "url": "https://yello.sh",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7224,7 +7225,7 @@
   "url": "https://github.com/kaarelkaarelson/lingbot-world-v2-realtime",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 4
  },
  {
@@ -7235,7 +7236,7 @@
   "url": "https://www.computesdk.com/benchmarks/ai-gateway/models",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 7
  },
  {
@@ -7246,7 +7247,7 @@
   "url": "https://github.com/vakahnke/Timeline",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7257,7 +7258,7 @@
   "url": "https://github.com/colinedwardwood/sagemcom-docsis-exporter",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7268,7 +7269,7 @@
   "url": "https://github.com/luantak/is-malicious",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 3
  },
  {
@@ -7279,7 +7280,7 @@
   "url": "https://koieditor.com/",
   "source": "Hacker News",
   "added": "2026-09-19",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 6
  },
  {
@@ -7290,7 +7291,7 @@
   "url": "https://www.producthunt.com/products/voicecap",
   "source": "Product Hunt",
   "added": "2026-09-19",
-  "checked": "2026-11-24"
+  "checked": "2026-12-04"
  },
  {
   "id": "cdae731e0e4a",
@@ -7300,7 +7301,7 @@
   "url": "https://sigabrt.dev",
   "source": "Hacker News",
   "added": "2026-09-20",
-  "checked": "2026-11-24",
+  "checked": "2026-12-04",
   "votes": 81
  },
  {
@@ -15726,7 +15727,7 @@
   "url": "https://www.producthunt.com/products/docsalot-2",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "479ff4d91b05",
@@ -15737,7 +15738,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 291,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "a57d7c416a19",
@@ -15747,7 +15748,7 @@
   "url": "https://www.producthunt.com/products/notch-11",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "3ce7e2131b5f",
@@ -15757,7 +15758,7 @@
   "url": "https://www.producthunt.com/products/hacker-noon",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "91bb1c35c9be",
@@ -15767,7 +15768,7 @@
   "url": "https://www.producthunt.com/products/axl-2",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "44c423ef82ae",
@@ -15777,7 +15778,7 @@
   "url": "https://www.producthunt.com/products/archie-3",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "0c45ecc51681",
@@ -15787,7 +15788,7 @@
   "url": "https://www.producthunt.com/products/zigzag-3",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "b405aa1eec33",
@@ -15798,7 +15799,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 84,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "66d6ca59a8a5",
@@ -15808,7 +15809,7 @@
   "url": "https://www.producthunt.com/products/nomac",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "5eb9d5836c89",
@@ -15818,7 +15819,7 @@
   "url": "https://www.producthunt.com/products/notchisland-2",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "49c4f5270c0c",
@@ -15829,7 +15830,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 58,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "4081ab8ccb61",
@@ -15839,7 +15840,7 @@
   "url": "https://www.producthunt.com/products/tilde-for-mac",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "519a31e951d0",
@@ -15849,7 +15850,7 @@
   "url": "https://www.producthunt.com/products/keypause",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "1b9ed3b2853b",
@@ -15859,7 +15860,7 @@
   "url": "https://www.producthunt.com/products/textly-capture-copy-paste",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "4d0dba194964",
@@ -15870,7 +15871,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 40,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "40453953a48c",
@@ -15880,7 +15881,7 @@
   "url": "https://www.producthunt.com/products/sagecraft",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "fc1d780f3152",
@@ -15890,7 +15891,7 @@
   "url": "https://www.producthunt.com/products/tinker-2",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "7c9228496e77",
@@ -15900,7 +15901,7 @@
   "url": "https://www.producthunt.com/products/marble-by-world-labs",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "ac5dd810931c",
@@ -15910,7 +15911,7 @@
   "url": "https://www.producthunt.com/products/agent-clan",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "6fd52282876d",
@@ -15920,7 +15921,7 @@
   "url": "https://www.producthunt.com/products/polylane",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "5b075e158ff2",
@@ -15930,7 +15931,7 @@
   "url": "https://www.producthunt.com/products/memorias-3",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "dadccd5b19eb",
@@ -15941,7 +15942,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 15,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "cc10d42df2f4",
@@ -15952,7 +15953,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 21,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "31268803b0a9",
@@ -15963,7 +15964,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 14,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "e4726461c9ec",
@@ -15974,7 +15975,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 10,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "0ccbb8df2aa1",
@@ -15984,8 +15985,8 @@
   "url": "https://github.com/nace-ai/kapitsa",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 870,
-  "checked": "2026-11-23"
+  "votes": 948,
+  "checked": "2026-12-04"
  },
  {
   "id": "c6db9c4b0cbf",
@@ -15996,7 +15997,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "55b352ac12c5",
@@ -16006,8 +16007,8 @@
   "url": "https://github.com/zeekk0/OpenAmika",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 684,
-  "checked": "2026-11-23"
+  "votes": 807,
+  "checked": "2026-12-04"
  },
  {
   "id": "94eff5318342",
@@ -16018,7 +16019,8 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "9a394258f199",
@@ -16028,7 +16030,7 @@
   "url": "https://www.producthunt.com/products/openvisio",
   "source": "Product Hunt",
   "added": "2026-11-08",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "b25a15ba90f8",
@@ -16039,7 +16041,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "56110406596a",
@@ -16049,8 +16051,8 @@
   "url": "https://huggingface.co/spaces/Edge0/Audio8-TTS-Realistic-Air",
   "source": "Hugging Face",
   "added": "2026-11-08",
-  "votes": 61,
-  "checked": "2026-11-23"
+  "votes": 65,
+  "checked": "2026-12-04"
  },
  {
   "id": "ef9032128ced",
@@ -16061,7 +16063,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "be440d9f5b0b",
@@ -16072,7 +16074,7 @@
   "source": "GitHub",
   "added": "2026-11-08",
   "votes": 536,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "66b73576c6dc",
@@ -16082,8 +16084,8 @@
   "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
   "source": "Hugging Face",
   "added": "2026-11-08",
-  "votes": 2397,
-  "checked": "2026-11-23"
+  "votes": 2420,
+  "checked": "2026-12-04"
  },
  {
   "id": "422fc553f14c",
@@ -16094,7 +16096,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "e64b71a86ad4",
@@ -16105,7 +16107,7 @@
   "source": "GitHub",
   "added": "2026-11-08",
   "votes": 487,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "d22a90770206",
@@ -16115,8 +16117,8 @@
   "url": "https://github.com/sitor-ai/frametell",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 531,
-  "checked": "2026-11-23"
+  "votes": 557,
+  "checked": "2026-12-04"
  },
  {
   "id": "ecc725070f59",
@@ -16127,7 +16129,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "e7847911f4a5",
@@ -16138,7 +16140,7 @@
   "source": "GitHub",
   "added": "2026-11-08",
   "votes": 496,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "168a4d097e98",
@@ -16148,8 +16150,8 @@
   "url": "https://huggingface.co/spaces/ALSv/fall",
   "source": "Hugging Face",
   "added": "2026-11-08",
-  "votes": 137,
-  "checked": "2026-11-23"
+  "votes": 142,
+  "checked": "2026-12-04"
  },
  {
   "id": "b1d46caf4949",
@@ -16160,7 +16162,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "7930301c9c12",
@@ -16170,8 +16172,8 @@
   "url": "https://github.com/Kai-Jungsthoefel/SOMA",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 528,
-  "checked": "2026-11-23"
+  "votes": 594,
+  "checked": "2026-12-04"
  },
  {
   "id": "afb0d939c462",
@@ -16182,7 +16184,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f37532b3df65",
@@ -16192,8 +16194,8 @@
   "url": "https://github.com/Hybirdss/Hycli",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 481,
-  "checked": "2026-11-23"
+  "votes": 484,
+  "checked": "2026-12-04"
  },
  {
   "id": "a7b15dbf38ff",
@@ -16203,8 +16205,8 @@
   "url": "https://huggingface.co/spaces/AlexSinHF/Krea-2-identity-loras",
   "source": "Hugging Face",
   "added": "2026-11-08",
-  "votes": 59,
-  "checked": "2026-11-23"
+  "votes": 62,
+  "checked": "2026-12-04"
  },
  {
   "id": "ae02063db6d9",
@@ -16215,7 +16217,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "35f9869776b9",
@@ -16225,8 +16227,8 @@
   "url": "https://github.com/JMS1717/ming-voice",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 451,
-  "checked": "2026-11-23"
+  "votes": 461,
+  "checked": "2026-12-04"
  },
  {
   "id": "618e426b852b",
@@ -16237,7 +16239,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "927623ffa3fd",
@@ -16247,8 +16249,8 @@
   "url": "https://github.com/SouravBeraAkaSpeed/xiryn",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 441,
-  "checked": "2026-11-23"
+  "votes": 446,
+  "checked": "2026-12-04"
  },
  {
   "id": "730ed76b0b21",
@@ -16258,8 +16260,8 @@
   "url": "https://huggingface.co/spaces/k2-fsa/OmniVoice",
   "source": "Hugging Face",
   "added": "2026-11-08",
-  "votes": 1478,
-  "checked": "2026-11-23"
+  "votes": 1491,
+  "checked": "2026-12-04"
  },
  {
   "id": "12653c70df46",
@@ -16270,7 +16272,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "d8c76c2a341f",
@@ -16280,8 +16282,8 @@
   "url": "https://github.com/uclanlp/OpenVLHarness",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 571,
-  "checked": "2026-11-23"
+  "votes": 740,
+  "checked": "2026-12-04"
  },
  {
   "id": "eb2c8a81e103",
@@ -16292,7 +16294,7 @@
   "source": "Hugging Face",
   "added": "2026-11-08",
   "votes": 278,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "58aad6efaf52",
@@ -16303,7 +16305,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "94e507a5b0de",
@@ -16313,8 +16315,8 @@
   "url": "https://github.com/kyy-logs/code-review-skill",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 517,
-  "checked": "2026-11-23"
+  "votes": 523,
+  "checked": "2026-12-04"
  },
  {
   "id": "8cfb0c052336",
@@ -16325,7 +16327,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "8542b704df49",
@@ -16335,8 +16337,8 @@
   "url": "https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 492,
-  "checked": "2026-11-23"
+  "votes": 504,
+  "checked": "2026-12-04"
  },
  {
   "id": "c62688e3459e",
@@ -16347,7 +16349,7 @@
   "source": "Hacker News",
   "added": "2026-11-08",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "adb8f87a97d8",
@@ -16357,8 +16359,8 @@
   "url": "https://github.com/devvmhq/devvm",
   "source": "GitHub",
   "added": "2026-11-08",
-  "votes": 765,
-  "checked": "2026-11-23"
+  "votes": 863,
+  "checked": "2026-12-04"
  },
  {
   "id": "2b629bdcf1ee",
@@ -19719,7 +19721,7 @@
   "url": "https://www.producthunt.com/products/emayler",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "25b360ab0cbe",
@@ -19730,7 +19732,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 276,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "342bd8b430ec",
@@ -19740,7 +19742,7 @@
   "url": "https://www.producthunt.com/products/privacyboard",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "2e003b2739de",
@@ -19750,7 +19752,7 @@
   "url": "https://www.producthunt.com/products/pixel-office-3",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "61459427a1de",
@@ -19760,7 +19762,7 @@
   "url": "https://www.producthunt.com/products/rakazo",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "3a1c58a5025d",
@@ -19770,7 +19772,7 @@
   "url": "https://www.producthunt.com/products/tulvo",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "61dade6b5da5",
@@ -19780,7 +19782,7 @@
   "url": "https://www.producthunt.com/products/collecto-rs",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "063f1814915b",
@@ -19790,7 +19792,7 @@
   "url": "https://www.producthunt.com/products/spiik",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "fd57e6e69769",
@@ -19800,7 +19802,7 @@
   "url": "https://www.producthunt.com/products/twobucket",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "e51ebdd36336",
@@ -19810,7 +19812,7 @@
   "url": "https://www.producthunt.com/products/frevana-2",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "fac9fb4341ef",
@@ -19821,7 +19823,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 67,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "568d8c61a1d0",
@@ -19831,7 +19833,7 @@
   "url": "https://www.producthunt.com/products/talyn",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "8952e3f6217d",
@@ -19842,7 +19844,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 56,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "124e6a2dec14",
@@ -19853,7 +19855,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 49,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "50eabf77b1db",
@@ -19863,7 +19865,7 @@
   "url": "https://www.producthunt.com/products/byteask-cloud-agents",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "2fcd026da935",
@@ -19873,7 +19875,7 @@
   "url": "https://www.producthunt.com/products/gotemail",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "8eafc4036e8e",
@@ -19883,7 +19885,7 @@
   "url": "https://www.producthunt.com/products/perit-marketplace",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f174c358613d",
@@ -19893,7 +19895,7 @@
   "url": "https://www.producthunt.com/products/huntmonitor",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f26e973913f0",
@@ -19903,8 +19905,8 @@
   "url": "https://www.niklasroy.com/carton-clock/",
   "source": "Hacker News",
   "added": "2026-11-15",
-  "votes": 88,
-  "checked": "2026-11-23"
+  "votes": 90,
+  "checked": "2026-12-04"
  },
  {
   "id": "c58a15412644",
@@ -19914,7 +19916,7 @@
   "url": "https://www.producthunt.com/products/remindly-6",
   "source": "Product Hunt",
   "added": "2026-11-15",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "e7e8ef058ee8",
@@ -19925,7 +19927,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 32,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "48580265c0d2",
@@ -19936,7 +19938,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 14,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "87e9c31e2bbd",
@@ -19947,7 +19949,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 11,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "860e570c253d",
@@ -19957,8 +19959,8 @@
   "url": "https://huggingface.co/spaces/MegaPotatoAI/AI-Image-Upscaler",
   "source": "Hugging Face",
   "added": "2026-11-15",
-  "votes": 33,
-  "checked": "2026-11-23"
+  "votes": 37,
+  "checked": "2026-12-04"
  },
  {
   "id": "9ea82641f8f0",
@@ -19968,8 +19970,8 @@
   "url": "https://whiteboard.puter.com/",
   "source": "Hacker News",
   "added": "2026-11-15",
-  "votes": 8,
-  "checked": "2026-11-23"
+  "votes": 9,
+  "checked": "2026-12-04"
  },
  {
   "id": "834dea236833",
@@ -19980,7 +19982,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 9,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "3d58b63de827",
@@ -19991,7 +19993,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 7,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "7b346279d2df",
@@ -20002,7 +20004,7 @@
   "source": "Hugging Face",
   "added": "2026-11-15",
   "votes": 298,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "1e25f0696670",
@@ -20012,20 +20014,8 @@
   "url": "https://huggingface.co/spaces/trellis-community/TRELLIS",
   "source": "Hugging Face",
   "added": "2026-11-15",
-  "votes": 843,
-  "checked": "2026-11-23"
- },
- {
-  "id": "1636f6de212b",
-  "name": "windows-optimizer",
-  "description": "Windows Optimizer: Advanced System Tweaks and Performance Enhancements.",
-  "category": "Coding & Dev",
-  "url": "https://github.com/shivsupratik/windows-optimizer",
-  "source": "GitHub",
-  "added": "2026-11-15",
-  "votes": 1104,
-  "checked": "2026-11-23",
-  "fails": 1
+  "votes": 866,
+  "checked": "2026-12-04"
  },
  {
   "id": "b4c40b06d2b5",
@@ -20036,7 +20026,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 14,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "a5f58429b385",
@@ -20047,19 +20037,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 5,
-  "checked": "2026-11-23"
- },
- {
-  "id": "d1fdc317389b",
-  "name": "multiaccountmanager-enhancement",
-  "description": "Multiaccountmanager 2026: Complete Standalone Setup, Fully Pre-Activated, Ready to Install.",
-  "category": "Coding & Dev",
-  "url": "https://github.com/pastebin2019/multiaccountmanager-enhancement",
-  "source": "GitHub",
-  "added": "2026-11-15",
-  "votes": 1104,
-  "checked": "2026-11-23",
-  "fails": 1
+  "checked": "2026-12-04"
  },
  {
   "id": "a9bf3b59e1f5",
@@ -20070,7 +20048,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "cd25109565b4",
@@ -20081,19 +20059,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 6,
-  "checked": "2026-11-23"
- },
- {
-  "id": "c615070e2bd2",
-  "name": "chimera-desktop-suite",
-  "description": "Chimera: Pre-configured Desktop Utility Suite with Full Installer.",
-  "category": "Coding & Dev",
-  "url": "https://github.com/angelonyn/chimera-desktop-suite",
-  "source": "GitHub",
-  "added": "2026-11-15",
-  "votes": 1104,
-  "checked": "2026-11-23",
-  "fails": 1
+  "checked": "2026-12-04"
  },
  {
   "id": "1f7c55ea60b8",
@@ -20104,19 +20070,7 @@
   "source": "Hacker News",
   "added": "2026-11-15",
   "votes": 5,
-  "checked": "2026-11-23"
- },
- {
-  "id": "ab46b4892965",
-  "name": "ai--manus2.0",
-  "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
-  "category": "Coding & Dev",
-  "url": "https://github.com/Topkiflare74/ai--manus2.0",
-  "source": "GitHub",
-  "added": "2026-11-15",
-  "votes": 678,
-  "checked": "2026-11-23",
-  "fails": 1
+  "checked": "2026-12-04"
  },
  {
   "id": "df68e50a1e11",
@@ -20126,8 +20080,8 @@
   "url": "https://github.com/0xS4N4TG/kinetograph",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 544,
-  "checked": "2026-11-23"
+  "votes": 565,
+  "checked": "2026-12-04"
  },
  {
   "id": "c1de4efd4baa",
@@ -20137,8 +20091,8 @@
   "url": "https://github.com/jazzenchen/agent-hud-open",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 750,
-  "checked": "2026-11-23"
+  "votes": 1203,
+  "checked": "2026-12-04"
  },
  {
   "id": "173bda1cb8fd",
@@ -20148,8 +20102,8 @@
   "url": "https://github.com/21stware/bowel",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 628,
-  "checked": "2026-11-23"
+  "votes": 1237,
+  "checked": "2026-12-04"
  },
  {
   "id": "6338d03573a9",
@@ -20159,8 +20113,8 @@
   "url": "https://github.com/swipt-automation/swipt",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 575,
-  "checked": "2026-11-23"
+  "votes": 613,
+  "checked": "2026-12-04"
  },
  {
   "id": "2355b4f1b8c9",
@@ -20170,8 +20124,8 @@
   "url": "https://github.com/zaxiu88888/issue-rag",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 498,
-  "checked": "2026-11-23"
+  "votes": 507,
+  "checked": "2026-12-04"
  },
  {
   "id": "eb91946ecbe1",
@@ -20181,8 +20135,8 @@
   "url": "https://github.com/simplexai-labs/linger",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 4157,
-  "checked": "2026-11-23"
+  "votes": 6082,
+  "checked": "2026-12-04"
  },
  {
   "id": "a75fcdbc5a1c",
@@ -20193,7 +20147,8 @@
   "source": "GitHub",
   "added": "2026-11-15",
   "votes": 309,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "6e2009be9b15",
@@ -20204,7 +20159,8 @@
   "source": "GitHub",
   "added": "2026-11-15",
   "votes": 297,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "0b05cf880900",
@@ -20214,8 +20170,8 @@
   "url": "https://github.com/Dongbumlee/ontosmith",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 299,
-  "checked": "2026-11-23"
+  "votes": 306,
+  "checked": "2026-12-04"
  },
  {
   "id": "96081a5c43ec",
@@ -20225,8 +20181,8 @@
   "url": "https://github.com/YOLOW92/pagesift",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 308,
-  "checked": "2026-11-23"
+  "votes": 320,
+  "checked": "2026-12-04"
  },
  {
   "id": "83738d683afe",
@@ -20236,8 +20192,8 @@
   "url": "https://github.com/jammaru/sakutto",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 283,
-  "checked": "2026-11-23"
+  "votes": 324,
+  "checked": "2026-12-04"
  },
  {
   "id": "11cf3cf882f8",
@@ -20247,8 +20203,8 @@
   "url": "https://github.com/lemonadesaltbagel/airlock",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 324,
-  "checked": "2026-11-23"
+  "votes": 488,
+  "checked": "2026-12-04"
  },
  {
   "id": "03585b86f003",
@@ -20258,8 +20214,8 @@
   "url": "https://github.com/affifuddin-hazam/ghost-infer",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 264,
-  "checked": "2026-11-23"
+  "votes": 274,
+  "checked": "2026-12-04"
  },
  {
   "id": "1a9ef4722545",
@@ -20269,8 +20225,8 @@
   "url": "https://github.com/silverdugongenhance/PromptReel",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 207,
-  "checked": "2026-11-23"
+  "votes": 208,
+  "checked": "2026-12-04"
  },
  {
   "id": "d88d42ba33d7",
@@ -20280,8 +20236,8 @@
   "url": "https://github.com/n4ze3m/tiny-voca",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 880,
-  "checked": "2026-11-23"
+  "votes": 982,
+  "checked": "2026-12-04"
  },
  {
   "id": "e3d7331f9eb7",
@@ -20291,8 +20247,8 @@
   "url": "https://github.com/justxor/deepseek-local-guide-ru",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 197,
-  "checked": "2026-11-23"
+  "votes": 198,
+  "checked": "2026-12-04"
  },
  {
   "id": "9404a6c575a3",
@@ -20302,8 +20258,8 @@
   "url": "https://github.com/Magnvs7/Promethevs",
   "source": "GitHub",
   "added": "2026-11-15",
-  "votes": 193,
-  "checked": "2026-11-23"
+  "votes": 199,
+  "checked": "2026-12-04"
  },
  {
   "id": "74594cb4bee5",
@@ -24776,7 +24732,7 @@
   "url": "https://www.producthunt.com/products/hydrilla",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "70bcdef0b4e9",
@@ -24786,7 +24742,7 @@
   "url": "https://www.producthunt.com/products/gauth-ai-course",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "9ebef4a887a9",
@@ -24796,7 +24752,7 @@
   "url": "https://www.producthunt.com/products/dog-translator-supertranslator",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "56761e99df17",
@@ -24806,7 +24762,7 @@
   "url": "https://www.producthunt.com/products/tesla",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "62c42c9e4f4b",
@@ -24816,8 +24772,8 @@
   "url": "https://github.com/ruairidhflint/news-blocklist",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 20,
-  "checked": "2026-11-23"
+  "votes": 21,
+  "checked": "2026-12-04"
  },
  {
   "id": "5292c8d4c388",
@@ -24827,7 +24783,7 @@
   "url": "https://www.producthunt.com/products/modem",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "031ca531e656",
@@ -24837,7 +24793,7 @@
   "url": "https://www.producthunt.com/products/journalistic-tech",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "4416d3036936",
@@ -24848,7 +24804,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 14,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f5fb02d838e9",
@@ -24858,7 +24814,7 @@
   "url": "https://www.producthunt.com/products/naturefunding-org",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "73d9934d8f4f",
@@ -24869,7 +24825,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 12,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "1229cf56df79",
@@ -24879,7 +24835,7 @@
   "url": "https://www.producthunt.com/products/spikely",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "03b4f686addd",
@@ -24889,7 +24845,7 @@
   "url": "https://www.producthunt.com/products/orpheus-2",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "d6386c3f1d8a",
@@ -24899,8 +24855,8 @@
   "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 8,
-  "checked": "2026-11-23"
+  "votes": 9,
+  "checked": "2026-12-04"
  },
  {
   "id": "bdd9f311de9d",
@@ -24910,7 +24866,7 @@
   "url": "https://www.producthunt.com/products/mai-image-2-3",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "48f049b46d55",
@@ -24920,7 +24876,7 @@
   "url": "https://www.producthunt.com/products/kopyo",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f942d3bea444",
@@ -24930,8 +24886,8 @@
   "url": "https://trixapp.ai/",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 7,
-  "checked": "2026-11-23"
+  "votes": 8,
+  "checked": "2026-12-04"
  },
  {
   "id": "930b715529a5",
@@ -24941,7 +24897,7 @@
   "url": "https://www.producthunt.com/products/figmamcp",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "885421c650f3",
@@ -24951,8 +24907,8 @@
   "url": "https://github.com/ltrgoddard/gall",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 7,
-  "checked": "2026-11-23"
+  "votes": 8,
+  "checked": "2026-12-04"
  },
  {
   "id": "6dbe4b9c6afd",
@@ -24962,7 +24918,7 @@
   "url": "https://www.producthunt.com/products/open-source-solana-wallet",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "7f90e2d5e0f6",
@@ -24973,7 +24929,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 7,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "fc33fa220e83",
@@ -24983,7 +24939,7 @@
   "url": "https://www.producthunt.com/products/leantake",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "275b762ca19f",
@@ -24994,7 +24950,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 7,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "510255aa8c0e",
@@ -25004,7 +24960,7 @@
   "url": "https://www.producthunt.com/products/chat-with-work",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "7d1fb984619b",
@@ -25014,7 +24970,7 @@
   "url": "https://www.producthunt.com/products/omi-work",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "53b32f69db02",
@@ -25024,7 +24980,7 @@
   "url": "https://www.producthunt.com/products/ashwa",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "6e676fd8f480",
@@ -25034,7 +24990,7 @@
   "url": "https://www.producthunt.com/products/plango",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "c0df6fd45194",
@@ -25044,8 +25000,8 @@
   "url": "https://huggingface.co/spaces/lewtun/from-llms-to-swarms",
   "source": "Hugging Face",
   "added": "2026-11-23",
-  "votes": 27,
-  "checked": "2026-11-23"
+  "votes": 40,
+  "checked": "2026-12-04"
  },
  {
   "id": "eb5418e8c391",
@@ -25055,7 +25011,7 @@
   "url": "https://www.producthunt.com/products/motionflare",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "3713bb790863",
@@ -25065,7 +25021,7 @@
   "url": "https://www.producthunt.com/products/visitors",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "167e976c15e4",
@@ -25075,8 +25031,8 @@
   "url": "https://huggingface.co/spaces/linlinlinlinsdada/Jeveration",
   "source": "Hugging Face",
   "added": "2026-11-23",
-  "votes": 22,
-  "checked": "2026-11-23"
+  "votes": 32,
+  "checked": "2026-12-04"
  },
  {
   "id": "6ff6e6933cfd",
@@ -25086,8 +25042,8 @@
   "url": "https://github.com/okcontract/zean",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 6,
-  "checked": "2026-11-23"
+  "votes": 7,
+  "checked": "2026-12-04"
  },
  {
   "id": "557c4630538c",
@@ -25097,7 +25053,7 @@
   "url": "https://www.producthunt.com/products/branchery",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "f87348cf2f8f",
@@ -25108,7 +25064,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 6,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "b22d2c40ab41",
@@ -25118,7 +25074,7 @@
   "url": "https://www.producthunt.com/products/snowly-2",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "ed9acda6122f",
@@ -25128,8 +25084,8 @@
   "url": "https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0",
   "source": "Hugging Face",
   "added": "2026-11-23",
-  "votes": 23,
-  "checked": "2026-11-23"
+  "votes": 74,
+  "checked": "2026-12-04"
  },
  {
   "id": "c419eadf1990",
@@ -25139,7 +25095,7 @@
   "url": "https://www.producthunt.com/products/replit",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "b202b0d926c6",
@@ -25149,7 +25105,7 @@
   "url": "https://www.producthunt.com/products/strict",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "2dbefeb4c9dc",
@@ -25159,7 +25115,7 @@
   "url": "https://www.producthunt.com/products/othor-ai",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "95b825459805",
@@ -25169,8 +25125,8 @@
   "url": "https://github.com/pierridotite/mobile-agent-testers",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 1391,
-  "checked": "2026-11-23"
+  "votes": 3504,
+  "checked": "2026-12-04"
  },
  {
   "id": "74fc3d63f362",
@@ -25181,7 +25137,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "ebb5ef4bb164",
@@ -25191,7 +25147,7 @@
   "url": "https://www.producthunt.com/products/extrabar",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "0cf6981a24a6",
@@ -25201,8 +25157,8 @@
   "url": "https://www.hammerspoon.org/",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 5,
-  "checked": "2026-11-23"
+  "votes": 7,
+  "checked": "2026-12-04"
  },
  {
   "id": "b3aa1b5f8f09",
@@ -25212,7 +25168,7 @@
   "url": "https://www.producthunt.com/products/freddy",
   "source": "Product Hunt",
   "added": "2026-11-23",
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "185c9e30de15",
@@ -25223,7 +25179,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "c05abef48d4d",
@@ -25234,7 +25190,7 @@
   "source": "Hacker News",
   "added": "2026-11-23",
   "votes": 5,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04"
  },
  {
   "id": "0ee5a2b1879f",
@@ -25244,8 +25200,8 @@
   "url": "https://github.com/pkukielka/gitfold",
   "source": "Hacker News",
   "added": "2026-11-23",
-  "votes": 5,
-  "checked": "2026-11-23"
+  "votes": 6,
+  "checked": "2026-12-04"
  },
  {
   "id": "7754a860ec78",
@@ -25255,8 +25211,8 @@
   "url": "https://huggingface.co/spaces/victor/LongCat-Video-Avatar-1.6",
   "source": "Hugging Face",
   "added": "2026-11-23",
-  "votes": 20,
-  "checked": "2026-11-23"
+  "votes": 44,
+  "checked": "2026-12-04"
  },
  {
   "id": "565beedd5ab5",
@@ -25266,8 +25222,8 @@
   "url": "https://github.com/fendouai/ViralForge",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 553,
-  "checked": "2026-11-23"
+  "votes": 571,
+  "checked": "2026-12-04"
  },
  {
   "id": "c2113625e158",
@@ -25278,7 +25234,8 @@
   "source": "GitHub",
   "added": "2026-11-23",
   "votes": 505,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "c0f9e0924a06",
@@ -25288,8 +25245,8 @@
   "url": "https://github.com/w01fb0ss/PiBot",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 494,
-  "checked": "2026-11-23"
+  "votes": 846,
+  "checked": "2026-12-04"
  },
  {
   "id": "519602945e9c",
@@ -25299,8 +25256,8 @@
   "url": "https://github.com/jackson-cmd/claude-multi-desktop",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 354,
-  "checked": "2026-11-23"
+  "votes": 589,
+  "checked": "2026-12-04"
  },
  {
   "id": "33184f2f05af",
@@ -25311,7 +25268,8 @@
   "source": "GitHub",
   "added": "2026-11-23",
   "votes": 339,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "61d7eb4dca12",
@@ -25322,7 +25280,8 @@
   "source": "GitHub",
   "added": "2026-11-23",
   "votes": 338,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "9105585e6902",
@@ -25333,7 +25292,8 @@
   "source": "GitHub",
   "added": "2026-11-23",
   "votes": 338,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "7958deecab36",
@@ -25344,7 +25304,8 @@
   "source": "GitHub",
   "added": "2026-11-23",
   "votes": 338,
-  "checked": "2026-11-23"
+  "checked": "2026-12-04",
+  "fails": 1
  },
  {
   "id": "472ecdf38877",
@@ -25354,8 +25315,8 @@
   "url": "https://github.com/sous-labs/songe",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 292,
-  "checked": "2026-11-23"
+  "votes": 1265,
+  "checked": "2026-12-04"
  },
  {
   "id": "a9536493f822",
@@ -25365,8 +25326,8 @@
   "url": "https://github.com/VoxDance-Lab/VoxMel",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 270,
-  "checked": "2026-11-23"
+  "votes": 500,
+  "checked": "2026-12-04"
  },
  {
   "id": "ae064d10d695",
@@ -25376,8 +25337,8 @@
   "url": "https://github.com/arxhr007/lxask",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 170,
-  "checked": "2026-11-23"
+  "votes": 269,
+  "checked": "2026-12-04"
  },
  {
   "id": "3db58ecdc045",
@@ -25387,8 +25348,8 @@
   "url": "https://github.com/Picom-code/pico-dgx-ds4",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 155,
-  "checked": "2026-11-23"
+  "votes": 217,
+  "checked": "2026-12-04"
  },
  {
   "id": "199031fabf8f",
@@ -25398,8 +25359,8 @@
   "url": "https://github.com/tarpetos/mimvox",
   "source": "GitHub",
   "added": "2026-11-23",
-  "votes": 155,
-  "checked": "2026-11-23"
+  "votes": 187,
+  "checked": "2026-12-04"
  },
  {
   "id": "e0eb81a743d4",
@@ -30857,5 +30818,636 @@
   "source": "Product Hunt",
   "added": "2026-12-03",
   "checked": "2026-12-03"
+ },
+ {
+  "id": "1754cbe87bf1",
+  "name": "Deeta",
+  "description": "Remembers what you need to know about your contacts.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/deeta",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "42407df21301",
+  "name": "ArchLang",
+  "description": "Floor plans as code, compiled to SVG/DXF/PDF.",
+  "category": "Coding & Dev",
+  "url": "https://playground.archlang.uk/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 260,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "3d272384e56c",
+  "name": "Pictory",
+  "description": "Make complete videos in Pictory, Claude, or ChatGPT.",
+  "category": "Video & Audio",
+  "url": "https://www.producthunt.com/products/pictory",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "2d34c4499732",
+  "name": "Mikama for Stripe",
+  "description": "Turn your Stripe Dashboard into a full set of books.",
+  "category": "Data & Research",
+  "url": "https://www.producthunt.com/products/mikama-for-stripe",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "af0a60d1f5d9",
+  "name": "Laravel Go",
+  "description": "Laravel's developer experience meets the power of Go.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/laravel-framework",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "5010623a77c8",
+  "name": "Nixorium",
+  "description": "NixOS fleet management, in daily use in my school's labs.",
+  "category": "Other",
+  "url": "https://github.com/giovantenne/nixorium",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 145,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "7e855509744a",
+  "name": "finerd split",
+  "description": "An AI agent for splitting expenses in your group chat.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/finerd-split",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "8e2b5ef7e48f",
+  "name": "Otari by Mozilla AI",
+  "description": "Every model and tool your agents need.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/mozilla-ai",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "684de0909f24",
+  "name": "HyScribe",
+  "description": "A drop-in replacement for WordPress, written in Rust.",
+  "category": "Coding & Dev",
+  "url": "https://github.com/hyscaler/HyScribe",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 92,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "af532b531960",
+  "name": "Padistry",
+  "description": "Textures and shortcuts for your Mac trackpad.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "ac0f4374e68b",
+  "name": "boltossource",
+  "description": "Custom X64-86 Operating System Written from Scratch.",
+  "category": "Coding & Dev",
+  "url": "https://github.com/adriantips/boltossource",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 52,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "9686bec7572b",
+  "name": "ArkType 3.0",
+  "description": "Set-theoretic precompiled TS validator.",
+  "category": "Agents & Automation",
+  "url": "https://arktype.io/docs/blog/3.0",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 49,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "794c81de5b4a",
+  "name": "Duospot",
+  "description": "Leave a photo in the spot it was taken.",
+  "category": "Image & Design",
+  "url": "https://www.producthunt.com/products/duospot",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "4bdbe7d1bbb6",
+  "name": "Notchy",
+  "description": "The notch Windows never had. Now it talks back.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/notchy-2",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "81fa9bdae15f",
+  "name": "Fuck it",
+  "description": "How I surrendered my privacy to agents.",
+  "category": "Agents & Automation",
+  "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 29,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "3da6377f5d62",
+  "name": "NotchOne",
+  "description": "Claude Code and Codex, living in your notch.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/notchone",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "a21a7b1f4fef",
+  "name": "Even More Gestures",
+  "description": "Mac trackpad gestures with presets for 60 apps.",
+  "category": "Productivity",
+  "url": "https://github.com/parterburn/even-more-gestures",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 24,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "0590b78e7ef6",
+  "name": "Netclicker",
+  "description": "Turn your phone into a streaming remote for your computer.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/netclicker",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "f4c34dbf1cf2",
+  "name": "Chrupio",
+  "description": "Records Slack huddles, knows voices, runs on Claude Code.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/chrupio",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "38f8e6778e11",
+  "name": "Capies",
+  "description": "Your desktop companion for a smoother workflow.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/capies",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "1f7a2a391359",
+  "name": "Turaen",
+  "description": "Turaen / Local-first AI coding workspace for Windows.",
+  "category": "Coding & Dev",
+  "url": "https://turaen.com/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 17,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "795be38b1fff",
+  "name": "MiniMax M4",
+  "description": "Scaling intelligence under compute constraints.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/minimax",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "5bd7e0c5eb53",
+  "name": "Zeniscan",
+  "description": "Accessibility risk scan & AI agent readiness, in 5 minutes.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/zeniscan",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "fbb90238a9a7",
+  "name": "sploithound",
+  "description": "Spot fake exploits and hidden malware in GitHub repos.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/sploithound",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "8ab9be8b8341",
+  "name": "Ripply Notes",
+  "description": "Sticky notes for your ChatGPT, Claude and Gemini chats.",
+  "category": "Productivity",
+  "url": "https://www.producthunt.com/products/ripply-notes",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "cca4021de26d",
+  "name": "FreeHand",
+  "description": "Agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time…",
+  "category": "Coding & Dev",
+  "url": "https://github.com/microsoft/FreeHand",
+  "source": "GitHub",
+  "added": "2026-12-04",
+  "votes": 1591,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "9761cf99c0c0",
+  "name": "Unlimited SVG · ZeroGPU Studio",
+  "description": "Turn any image into an editable SVG, live on ZeroGPU.",
+  "category": "Image & Design",
+  "url": "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU",
+  "source": "Hugging Face",
+  "added": "2026-12-04",
+  "votes": 23,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "ce82fb3c0dc9",
+  "name": "Daymoon",
+  "description": "Can ChatGPT read your docs? Find out and fix what it can't.",
+  "category": "Chat & LLMs",
+  "url": "https://www.producthunt.com/products/daymoon",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "d66ba7b4e3a4",
+  "name": "Stuck Hunt",
+  "description": "Rex session cleanup game.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/stuck-hunt",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "27494fb44060",
+  "name": "Ourcommonknowledge",
+  "description": "Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB.",
+  "category": "Data & Research",
+  "url": "https://ourcommonknowledge.com",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 11,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "e38045b5d428",
+  "name": "Glen",
+  "description": "A shared memory for all your companies agents.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/glen",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "a02976840a0e",
+  "name": "Mallard 1.0",
+  "description": "Qwen 3.8 with 5.2x smaller KV cache, similar performance.",
+  "category": "Chat & LLMs",
+  "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 9,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "de0adb84a2f0",
+  "name": "Thren",
+  "description": "AI agents that reason over your team's real knowledge.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/thren",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "b2284b9b2090",
+  "name": "Propello",
+  "description": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/propello-2",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "6bf9aa53884e",
+  "name": "1send",
+  "description": "Let your app, or your AI agent, send email in one call.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/1send",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "f69402a8e04d",
+  "name": "MacEx",
+  "description": "The Pro Finder for your Mac. Find files by describing them!",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/macex",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "b2de1284889e",
+  "name": "MiniCPM5 15B A2.5B Demo",
+  "description": "Official demo: MiniCPM5-15B-A2.5B.",
+  "category": "Other",
+  "url": "https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo",
+  "source": "Hugging Face",
+  "added": "2026-12-04",
+  "votes": 23,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "15ab6b7d41e1",
+  "name": "WriteRoom",
+  "description": "Dec Terminal, Markdown, Fast (macOS).",
+  "category": "Coding & Dev",
+  "url": "https://www.hogbaysoftware.com/writeroom/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 9,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "6a2a3be864c8",
+  "name": "Heatglass",
+  "description": "See where your Mac is hot, and which app is behind it.",
+  "category": "Other",
+  "url": "https://www.producthunt.com/products/heatglass",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "4a58b6c2b41b",
+  "name": "Invio Xero MCP Connector",
+  "description": "Xero MCP Connector for Multi-Entity Businesses.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/invio-xero-mcp-connector",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "888c94b2344d",
+  "name": "TwerkOS",
+  "description": "A WorkOS Clone. Built on Keycloak.",
+  "category": "Other",
+  "url": "https://github.com/xgp/TwerkOS",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 8,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "56ee7b9e8d45",
+  "name": "Trotta Mail",
+  "description": "Email for AI agents, screened before they read it.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/trotta",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "34cad7096adb",
+  "name": "Macotron",
+  "description": "Good-looking Mac menu bar plugins with QuickJS, agent-ready.",
+  "category": "Agents & Automation",
+  "url": "https://macotron.statico.io/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 8,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "9e0e69de53dc",
+  "name": "Experiential Observability",
+  "description": "Agent first observability.",
+  "category": "Coding & Dev",
+  "url": "https://www.producthunt.com/products/experiential-labs",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "442a90b57d2d",
+  "name": "Loupe",
+  "description": "Point at your Mac app. Your agent fixes it.",
+  "category": "Agents & Automation",
+  "url": "https://www.producthunt.com/products/loupe-7",
+  "source": "Product Hunt",
+  "added": "2026-12-04",
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "c475b71ec8e6",
+  "name": "fastforks",
+  "description": "3–5x faster inference for computer vision models, fastforks.",
+  "category": "Chat & LLMs",
+  "url": "https://github.com/kleinicke/fastforks",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 7,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "453a06a880d9",
+  "name": "Interlock",
+  "description": "An open shell command safety classifier.",
+  "category": "Coding & Dev",
+  "url": "https://gauss.motor.dev/motor/interlock",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 7,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "19ea2770e59b",
+  "name": "Platen Reader",
+  "description": "A free and OSS EPUB Reader for iOS and Mac.",
+  "category": "Coding & Dev",
+  "url": "https://shahidhussain.com/projects/platen-reader/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 7,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "e08077e41232",
+  "name": "RustPost",
+  "description": "Self-hosted mail suite in a single Rust binary (AGPL).",
+  "category": "Coding & Dev",
+  "url": "https://www.rustpost.org/en/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 7,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "7011ce87f135",
+  "name": "infinitary-apps",
+  "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+  "category": "Agents & Automation",
+  "url": "https://github.com/infinitary-labs/infinitary-apps",
+  "source": "GitHub",
+  "added": "2026-12-04",
+  "votes": 705,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "6d1bfe72a44a",
+  "name": "TabPFN-4",
+  "description": "A subquadratic tabular foundation model with sota perfs.",
+  "category": "Chat & LLMs",
+  "url": "https://priorlabs.ai/blog-posts/tabpfn-4",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 7,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "38454ea98aee",
+  "name": "unprompted",
+  "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+  "category": "Coding & Dev",
+  "url": "https://github.com/mocasus/unprompted",
+  "source": "GitHub",
+  "added": "2026-12-04",
+  "votes": 638,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "59579a4495d9",
+  "name": "Poxture",
+  "description": "Poxture App checks 8 desk habits, No image, no account, no subscription.",
+  "category": "Image & Design",
+  "url": "https://poxture.com/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "0ebf57412ebe",
+  "name": "Ming Image Design Studio",
+  "description": "Text-rich visual design with Ming-Image-0.2-Design.",
+  "category": "Image & Design",
+  "url": "https://huggingface.co/spaces/inclusionAI/ming-image-0-2-design",
+  "source": "Hugging Face",
+  "added": "2026-12-04",
+  "votes": 21,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "e2bf44e0d95e",
+  "name": "Padar.ai",
+  "description": "A multiplayer workspace for agentic product development.",
+  "category": "Agents & Automation",
+  "url": "https://www.padar.ai/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "e9eb84d12b8c",
+  "name": "BrokenLiquid",
+  "description": "SolidWorks but Open Source.",
+  "category": "Coding & Dev",
+  "url": "https://github.com/rdproberts/BrokenLiquid",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "ef296b421ac8",
+  "name": "Drake",
+  "description": "I automated saying yes to Claude Code.",
+  "category": "Agents & Automation",
+  "url": "https://yesman.drake.dev/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "24a0e81744d6",
+  "name": "Codefloe",
+  "description": "PiPiTi. Pi coding agent in your PowerPoint task-pane.",
+  "category": "Agents & Automation",
+  "url": "https://codefloe.com/yeikoff/pipiti",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "f05384fc8915",
+  "name": "Warpgate 0.31",
+  "description": "Open-source SSH/RDP/K8s bastion/PAM, now with GitOps.",
+  "category": "Coding & Dev",
+  "url": "https://warpgate.null.page/",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
+ },
+ {
+  "id": "6b8c8745c392",
+  "name": "Kuriko",
+  "description": "AI-built internal tools in your cloud with SSO, RBAC and RLS.",
+  "category": "Chat & LLMs",
+  "url": "https://github.com/UseKuriko/kuriko",
+  "source": "Hacker News",
+  "added": "2026-12-04",
+  "votes": 6,
+  "checked": "2026-12-04"
  }
 ]
